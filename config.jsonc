@@ -20,7 +20,7 @@
         { "key": "│ └  colors         │", "type": "colors", "symbol": "circle" },
         { "key": "├────────────────────┤", "type": "custom" },
         { "key": "│ PC                 │", "type": "host", "format": "{5} {1} ({2})" },
-        { "key": "│ ├ 󰢮 gpu            │", "type": "gpu", "format": "{1} {2}" },
+        { "key": "│ ├ 󰢮 gpu            │", "type": "gpu", "detectionMethod": "opengl", "format": "{1} {2}" },
         { "key": "│ ├ 󰓡 swap           │", "type": "swap" },
         { "key": "│ ├ 󰍛 cpu            │", "type": "cpu", "showPeCoreCount": true },
         { "key": "│ ├ 󰉉 disk           │", "type": "disk", "folders": "/" },
