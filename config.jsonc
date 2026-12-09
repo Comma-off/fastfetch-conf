@@ -25,7 +25,7 @@
         { "key": "│ ├ 󰍛 cpu            │", "type": "cpu", "showPeCoreCount": true },
         { "key": "│ ├ 󰉉 disk           │", "type": "disk", "folders": "/" },
         { "key": "│ ├  memory         │", "type": "memory" },
-        { "key": "│ ├  display        │", "type": "monitor", "format": "{1} {2}x{3} @ {11} Hz - {4} × {5} mm ({6} inches, {7} PPI)" },
+        { "key": "│ ├  display        │", "type": "monitor", "format": "{1} {2}x{3} @ {11} Hz" },
         { "key": "│ └  installed for  │", "type": "command", "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days" },
         { "key": "╰────────────────────╯", "type": "custom" }
     ]
